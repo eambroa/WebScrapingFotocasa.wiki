@@ -4,11 +4,11 @@ Este repositorio contiene los siguientes ficheros:
 
 * License: licencia del repositorio.
 
-* Un PDF con las respuestas a las preguntas.
+* PRACTICA1: pdf con las respuestas a las preguntas.
 
-* El código en Pyhton para ejecutar el web scraping.
+* Fotocasa_scraping.py: código en Pyhton para ejecutar el web scraping.
 
-*  El fichero csv con los datos extraídos.
+* Fotocasa_scraping.csv: El fichero csv con los datos extraídos.
 
 * Una carpeta llamada 'Pictures' con las imágenes obtenidas.
 
